@@ -66,7 +66,7 @@ All key parameters are in Section 1 of the code:
 
 ```cpp
 #define ADC_PIN        34      // Change if using different GPIO
-#define SAMPLE_RATE_HZ 500     // Increase for higher frequency signals
+#define SAMPLE_RATE_HZ 10000     // Increase for higher frequency signals
 #define BATCH_SIZE     10      // Samples per SSE packet
 
 const char* AP_SSID     = "ESP32_Oscilloscope";   // Change hotspot name
@@ -78,7 +78,7 @@ const char* AP_PASSWORD = "12345678";              // Change password
 For higher frequency signals, increase `SAMPLE_RATE_HZ`. The practical maximum with SSE overhead is around **2000 Hz**. Also update the JavaScript constant:
 
 ```javascript
-const SAMPLE_RATE = 500;   // Must match firmware SAMPLE_RATE_HZ
+const SAMPLE_RATE = 10000;   // Must match firmware SAMPLE_RATE_HZ
 ```
 
 ### Changing Attenuator Values
