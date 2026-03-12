@@ -23,4 +23,4 @@ Welcome to the project wiki. Use the links below to navigate:
 | WiFi | AP mode — `ESP32_Oscilloscope` / `12345678` |
 | URL | http://192.168.4.1 |
 | Libraries | None — built-in only |
-| Sample rate | 500 Hz |
+| Sample rate | 10000 Hz |
